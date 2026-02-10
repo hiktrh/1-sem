@@ -1,0 +1,44 @@
+#task1 {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 0 10px;
+}
+
+.flexitem1 {
+    flex: 2 1 200px;
+}
+.container{
+    border: 1px solid black;
+}
+audio {
+    width: 90%;
+    margin: 20px;
+}
+
+video {
+    width: 55%;
+    margin: 10px 0;
+}
+
+#head {
+    order: 1;
+    width: 100%;
+    text-align: center;
+}
+
+#item11 {
+    order: 2;
+    border: 1px solid black;
+   
+}
+
+#item12 {
+    order: 3;
+    border: 1px solid black;
+}
+#item13 {
+    order: 4;
+    border: 1px solid black;
+}

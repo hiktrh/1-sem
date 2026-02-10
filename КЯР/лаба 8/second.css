@@ -1,0 +1,331 @@
+.nav li {
+	display:inline;
+	margin-right: -4px;
+}
+.nav{
+	margin: 2%;
+	text-align: center;
+}
+.nav a{
+	width: 130px;
+    border: 1px solid rgb(34, 147, 22);
+    padding: 15px;
+    background-color: yellow;
+    text-decoration: none;
+    color: green;
+    font-size: 25px;
+    text-align: center;
+}
+
+
+/*Первое задание*/
+.one:hover{
+    transform: scale(0.5);
+}
+.two:hover{
+    transform: rotate(45deg);
+}
+.three:hover{
+    transform: translate(50px);
+}
+.four:hover{
+    transform: skew(-20deg);
+}
+img{
+    width: 220px;
+    height: 150px;
+}
+div{
+    margin: 60px;
+}
+/*Второе задание*/
+.but1:hover{
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+.but2:hover{
+background-color: white;
+border: 4px solid red;
+outline: 4px solid yellow;
+}
+.but3:hover{
+    border-left: none;
+    border-right: none;
+    border-top: 4px solid green;
+    border-bottom: 4px solid green;
+    background-color: white;
+}
+.but4:hover{
+    border-top: none;
+    border-bottom: none;
+    border-left: 4px solid blue;
+    border-right: 4px solid blue;
+    background-color: white;
+}
+.but5:hover{
+    background-color:white;
+    background-image: radial-gradient(yellow,yellow 10%,rgb(230, 82, 230) 25%, purple 50%,aqua 100%);
+    border: none;
+}
+/*Третье задание*/
+.five{
+transform-style: preserve-3d;
+transform: perspective(250px) rotateX(45deg);
+}
+.six{
+transform-style: preserve-3d;
+transform: perspective(250px) rotateY(45deg);
+}
+.seven{
+    transform-style: preserve-3d;
+    transform: perspective(250px) rotateX(45deg);
+}
+.eight{
+    transform-style: preserve-3d;
+    transform: perspective(250px) rotateY(-45deg);
+}
+/*Четвёртое задание*/
+.nine{
+    animation: img1 3s linear infinite;
+    transform-style: preserve-3d;
+    transform: perspective(250px) rotateY(40deg);
+    animation-fill-mode: forwards;
+}
+@keyframes img1{
+    0%{
+        left: 0;
+    }
+    50%{
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+        left:0;
+    }   
+    100%{
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+    }
+}
+.ten{
+    animation: img2 3s linear infinite ;
+    transform-style: preserve-3d;
+    transform: perspective(250px) rotateY(40deg);
+    animation-fill-mode: forwards;
+}
+@keyframes img2{
+    0%{
+        margin-left: -200px;
+        left: 0;
+    }
+    50%{
+        margin-left: -200px;
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+        left:0;
+    }   
+    100%{
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+        filter: blur(10px);
+    }
+}
+.eleven{
+    animation: img3 3s linear infinite;
+    transform-style: preserve-3d;
+    transform: perspective(250px) rotateY(40deg); 
+    animation-fill-mode: forwards; 
+}
+@keyframes img3{
+    0%{
+        margin-left: -200px;
+        left: 0;
+    }
+    50%{
+        margin-left: -200px;
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+        left:0;
+    }   
+    100%{
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+        filter:grayscale(1);
+    }
+}
+.twelve{
+    animation: img4 3s linear infinite;
+    transform-style: preserve-3d;
+    transform: perspective(250px) rotateY(40deg);  
+    animation-fill-mode: forwards; 
+}
+@keyframes img4{
+    0%{
+        margin-left: -200px;
+        left: 0;
+    }
+    50%{
+        margin-left: -200px;
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+        left:0;
+    }   
+    100%{
+        transform-style: preserve-3d;
+        transform: rotateY(0deg);
+        filter:invert(1);
+    }
+}
+.block{
+   display: inline-block; 
+}
+/*Пятое задание*/
+.thirteen{
+border: 3px solid black;
+width: 800px;
+height: 700px;
+background-image: url(13.jpg);
+animation: img5 10s linear infinite;
+}
+@keyframes img5
+{
+   0% { 
+    background-image: url(g1.jpg);
+    
+    
+}
+   25% { 
+    background-image: url(g2.jpg);
+    
+    
+}
+   50% { 
+    background-image: url(g3.jpg);
+    
+}
+    75% { 
+    background-image: url(g4.jpg);
+ 
+}
+    100% { 
+    background-image: url(13.jpg);
+ 
+}
+}
+/*Шестое задание*/
+.fourteen{
+    display: block;
+    width: 300px;
+    height: 200px;
+    animation: img6 4s linear infinite;
+    margin-bottom: 20px;
+}   
+@keyframes img6{
+    0%{
+        transform: translate(0px);
+    }
+    100%{
+      transform: translate(200px);
+    }
+}
+.fifeteen{
+    display: block;
+    width: 200px;
+    height: 200px;
+    animation: img7 4s linear infinite;
+    border: 2px solid black;
+    margin-bottom:20px ;
+}
+@keyframes img7{
+    0%{
+      transform: translate(0px);
+    }   
+    100%{
+      transform: translate(850px);
+      border-radius: 50%;
+      border: 2px solid black;
+    }
+}
+.sixteen{
+    display: block;
+    width: 300px;
+    height: 200px;
+    animation: img8 4s linear infinite;
+    margin-bottom: 20px;
+}
+@keyframes img8{
+    0%{
+    transform: translate(-500px);    
+    }
+    100%{
+      transform: translate(1150px); 
+    }
+}
+.seventeen{
+    display: block;
+    width: 300px;
+    height: 200px;
+    animation: img9 4s linear infinite;
+    margin-bottom: 20px;
+}
+@keyframes img9{
+    0%{
+      transform: translateY(0px);
+    }
+    100%{
+      transform: translateY(50px);
+    }
+}
+.eighteen{
+    display: block;
+    width: 300px;
+    height: 200px;
+    animation: img10 4s linear infinite;  
+    margin-bottom: 20px;
+    position: relative;
+}
+@keyframes img10{
+    0%{
+        left: 0;
+        top:0;
+    }
+    25%{
+        left:0; 
+        top:300px;
+    }
+    50%{
+        left:300px;
+        top:300px
+    }
+    75%{
+       left:300px;
+       top:0;
+    }
+    100%{
+       left:0;
+       top:0;
+    }
+}
+.nineteen{
+    height: 1600px;
+   
+}
+/*Седьмое задание*/
+.text{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+}
+.text:hover{
+    color: red;
+    transition-duration: 5s;
+}
+/*Восьмое задание*/
+h1{
+    animation: h1 5s infinite;
+    color: red;
+}
+@keyframes h1
+{
+   0% { opacity: 0;}
+   50% { opacity: 0.9;}
+   100% { opacity: 0;}
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/second.css">
+</head>
+<body>
+    <form>
+        <h3>Регистрация постоянного клиента</h3>
+        <table>
+          <tr>
+            <td class="labels"><label for="surname">Фамилия:</label></td>
+            <td>
+              <input type="text" class="inpts" name="surname" id="surname" placeholder="обязательно заполнить"/>
+            </td>
+          </tr>
+          <tr>
+            <td class="labels"><label for="name">Имя:</label></td>
+            <td>
+              <input type="text" class="inpts" name="name" id="name" placeholder="обязательно заполнить"/>
+            </td>
+          </tr>
+          <tr>
+            <td class="labels"><label for="fathname">Отчество:</label></td>
+            <td>
+              <input type="text" class="inpts" name="fathname" id="fathname" placeholder="обязательно заполнить"/>
+            </td>
+          </tr>
+          <tr>
+            <td class="labels"><label for="age">Ваш возраст:</label></td>
+            <td><input type="text" class="inpts" name="age" id="age" /></td>
+          </tr>
+          <tr>
+            <td class="labels"><span>Пол:</span></td>
+            <td>
+              <label>мужской<input type="checkbox" name="gender" value="male"/></label>
+              <label>женский<input type="checkbox" name="gender" value="female"/></label>
+            </td>
+          </tr>
+          <tr>
+            <td class="labels"><label for="email">Email:</label></td>
+            <td><input type="email" class="inpts" name="email" id="mail" /></td>
+          </tr>
+          <tr>
+            <td class="labels">
+              <label for="country">Страна проживания:</label>
+            </td>
+            <td>
+              <input type="text" class="inpts" name="country" id="country" />
+            </td>
+          </tr>
+          <tr>
+            <td class="labels">
+              <label for="source">Откуда вы узнали о нас?</label>
+            </td>
+            <td>
+              <select id="source" name="source">
+                <option>Выберите вариант</option>
+                <option>Интернет</option>
+                <option>Сарафанное радио</option>
+                <option>Телевидение</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td class="labels"><label for="date">Дата заполнения:</label></td>
+            <td><input type="date" id="date" name="date" /></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="text-align: center">
+              <button id="reg" type="submit">Регистрация</button>
+              <button type="reset">Отмена</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+        <footer id="footer"></footer>
+        <script src="/js/second.js">
+        </script>
+    

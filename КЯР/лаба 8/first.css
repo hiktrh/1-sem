@@ -1,0 +1,26 @@
+aside {
+    float: right;
+}
+aside ul {
+    margin: 0;
+    padding: 20px;
+}
+.menuitem {
+    list-style: none;
+    padding: 5px;
+}
+.menulink {
+    text-decoration: none;
+}
+.menulink:link {
+    color: #ff0000;
+}
+.menulink:visited {
+    color:   #8B0000;
+}
+.menulink:hover {
+    color: #008000;
+}
+.menulink:active {
+    color: rgb(184, 134, 11);
+}

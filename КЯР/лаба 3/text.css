@@ -1,0 +1,77 @@
+@font-face {
+    font-family: "samokat";
+    src: url(fonts/Caveat.woff) format('woff');
+}
+h1{
+    font-family: samokat;
+    display: block;
+    margin-bottom: 0px;
+    text-align: center;
+    font-weight: bold;
+    text-transform: lowercase;
+    font-size: 45px;
+    text-shadow:3px 3px 5px rgba(0,0,0,0.4) ;
+}
+@font-face {
+    font-family: "taxi";
+    src: url(fonts/Exo2.woff) format('woff');
+}
+h2{
+    font-family: taxi;
+    margin: 0.2rem 0px 1.2em 0;
+    text-indent: 25px;
+    text-align: left;
+}
+@font-face {
+    font-family: perelom;
+    src: url(fonts/Comfortaa.woff) format(woff);
+}
+.ay{
+    
+    font-family: perelom;
+    text-align:center;
+    line-height: 200%;
+    text-indent: 25px;
+    font-size: 20px;
+    margin: 0px;
+    
+}
+.ay::first-letter{
+    color:rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 45px;
+    background-color: hsla(275, 100%, 10%, 1);
+
+}
+ol li::before{
+   
+    color:rgb(0, 0, 255);
+
+}
+.no{
+    margin: 0px;
+}
+.none{
+    text-indent: 25px;
+    font-size: 20px;
+    font-family: perelom;
+
+
+}
+.none::first-line{
+    color: rgb(255, 0, 0);
+}
+ol li{ 
+    color: rgb(0, 0, 0); 
+    list-style-type: inherit; 
+    margin: 0px; 
+    font-size: 20px; 
+    font-family: Comfortaa; 
+     
+     
+} 
+li::marker{ 
+    
+    color: rgb(0, 0, 255);      
+
+}

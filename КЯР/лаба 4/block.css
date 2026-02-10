@@ -1,0 +1,70 @@
+.p1{
+    border-width: 4px;
+    border-style: solid;
+    border-color: orange navy yellow brown;
+}
+.p2{
+    border-width: 0 3px 0 3px;
+    border-style: solid;
+    border-color: #007BA7;
+}
+.p3{
+    border-width: 4px;
+    border-style: dashed;
+    border-color: rgb(43, 207, 229);
+    border-top-width: 4px;
+    border-top-style: solid;
+    border-top-color: rgb(229, 43, 80);
+}
+.p4{
+    border-width: 1px dotted orange;
+}
+.p5{
+    border: 2px  dashed rgb(158, 0, 0);
+    border-bottom-width:2px ;
+    border-bottom-style: solid;
+    border-bottom-color: navy;
+    border-top-width: 2px;
+    border-top-style: solid;
+    border-top-color: navy;
+}
+.p6{
+    border-width: 4px;
+    border-style: double;
+    border-color: #B3446C;
+}
+.p7{
+    border-top-width: 1px;
+    border-top-style: dashed;
+    border-top-color: #808000;
+    border-bottom-width: 3px;
+    border-bottom-style: solid;
+    border-bottom-color: #FF7518;
+}
+.p8{
+    border-bottom-width: 3px;
+    border-bottom-style: double;
+    border-bottom-color: #CC7722;
+    border-left-width: 3px;
+    border-left-style: double;
+    border-left-color: #CC7722;
+}
+.p9{
+    border-top-width: 3px;
+    border-top-style: ridge;
+    border-top-color: #B5A642;
+    border-right-width: 3px;
+    border-right-style: ridge;
+    border-right-color: #B5A642;
+}
+.p10{
+    border-bottom-width: 5px;
+    border-bottom-style: dotted;
+    border-bottom-color: rgb(0, 40, 0);
+    border-right-width: 5px;
+    border-right-style: dotted;
+    border-right-color: rgb(0, 40, 0);
+    border-left-width: 5px;
+    border-left-style: dotted;
+    border-left-color: rgb(0, 40, 0);
+}

@@ -1,0 +1,37 @@
+h3{ 
+ 
+  font-family:Verdana, Geneva, Tahoma, sans-serif; 
+  text-align: center; 
+   
+  } 
+   
+  .centre{ 
+   
+       
+    text-align: center; 
+  } 
+   
+   
+  .sign { 
+   background-color: #807c7c; 
+   padding: 100px; 
+   text-align: center; 
+   width: 100%; 
+  } 
+   
+  div {
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+        line-height: 1.6; 
+        color: black; 
+        max-width: 1500px; 
+        margin: 0 auto; 
+        padding: 20px;
+        background-color: rgb(237, 255, 220);
+  }
+  aside{
+    padding: 20px;
+    background-color: #f4f4f4; 
+    }
+  .alone{
+    height: 100vh;
+  }

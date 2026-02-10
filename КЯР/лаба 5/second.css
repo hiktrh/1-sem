@@ -1,0 +1,30 @@
+table{
+    border-collapse: separate;
+    border-spacing: 0px;
+    color: white;
+    margin: 0 auto;
+}
+th, td{
+    border: 2px solid black;
+    empty-cells: hide;
+}
+.secondcol{
+    background-color:#00BFFA;
+}
+.thirdcol{
+    background-color: purple;
+}
+.fourthcol{
+    background-color: green;
+}
+thead th{
+    background-color: darkblue;
+}
+td:first-child{
+    color: black;
+}
+caption{
+    font-size: 1.2em;
+    text-align: center;
+    color: black;
+}

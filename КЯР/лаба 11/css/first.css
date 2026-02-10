@@ -1,0 +1,152 @@
+body {
+  margin: 10px;
+  padding: 0;
+  background-color: rgb(175, 93, 252);
+}
+
+aside form p label input:hover {
+  border: 1px solid;
+  border-radius: 10px;
+}
+
+header {
+  width: 100%;
+  height: 100px;
+  background-color: aqua;
+}
+header img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 10px;
+  top: 10px;
+  height: 100px;
+}
+header #menu {
+  float: right;
+  margin-right: 5%;
+  margin-top: 10px;
+}
+header #menu ul {
+  display: inline-block;
+}
+header #menu ul .m_items {
+  border-radius: 5px;
+  list-style: none;
+  width: 100px;
+  margin: 0 20px;
+  text-align: center;
+  padding: 15px;
+  display: inline-block;
+}
+header #menu ul .m_items .m_link {
+  text-decoration: none;
+  color: black;
+}
+
+aside {
+  float: right;
+  width: 20%;
+  height: 100%;
+  margin-right: 20px;
+}
+aside #other_menu h4 {
+  text-align: center;
+}
+aside #other_menu #other_menu_items article {
+  width: 100%;
+  margin-bottom: 35px;
+}
+aside #other_menu #other_menu_items article img {
+  width: 100px;
+  float: left;
+}
+aside #other_menu #other_menu_items article p {
+  height: 70px;
+  margin: 0;
+  margin-left: 120px;
+}
+aside form {
+  width: 100%;
+  height: auto;
+}
+aside form h4 {
+  text-align: center;
+}
+aside form p {
+  height: 55px;
+}
+aside form p label {
+  margin-left: 10px;
+}
+aside form p label input {
+  border: 1px solid;
+  border-radius: 5px;
+  float: right;
+  margin-right: 20px;
+}
+aside form p label #review {
+  height: 50px;
+}
+aside form button {
+  display: block;
+  border: 1px solid;
+  border-radius: 5px;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+section {
+  width: 79%;
+}
+
+footer {
+  height: 100px;
+  background-color: yellow;
+}
+footer p {
+  padding: 40px;
+  text-align: center;
+}
+
+#first_section h1 {
+  text-align: center;
+}
+#first_section #first_p_div {
+  text-align: center;
+}
+#first_section #first_p_div .first_p_section {
+  display: inline-block;
+  width: 20%;
+  height: 200px;
+  padding: 15px;
+  margin-top: 0;
+  background-color: chartreuse;
+  border-radius: 5px;
+}
+#first_section #first_p_div #midp {
+  margin: 25px 100px;
+  margin-top: 0;
+}
+
+#second_section h1 {
+  text-align: center;
+  margin-top: 0;
+}
+#second_section #second_section_img {
+  text-align: center;
+  margin-bottom: 58px;
+}
+#second_section img {
+  width: 20%;
+  height: 168px;
+  margin: 0 25px;
+  border-radius: 5px;
+}
+
+h1 {
+  font-size: 25px;
+}
+h1 + div p {
+  font-size: 16.6666666667px;
+}/*# sourceMappingURL=first.css.map */

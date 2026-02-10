@@ -1,0 +1,22 @@
+div{
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    border: 2px solid;
+}
+.img1{
+    background-image: linear-gradient( rgb(11, 11, 188), rgb(52, 7, 52), rgb(195, 19, 19));
+}
+.img2{
+    background-image: repeating-linear-gradient(45deg, rgb(240, 16, 31),rgb(240, 16, 31) 5px,rgb(29, 123, 196) 5px, rgb(29, 123, 196) 10px);
+}
+.img3{
+    background-image: radial-gradient(#d1ee17,#1e8914);
+}
+.img4{
+    background-image: repeating-radial-gradient(yellow,yellow 5px,green 5px, green 15px);
+}
+.img5{
+    background-image: radial-gradient(yellow, green, transparent), linear-gradient( blue, purple);
+}

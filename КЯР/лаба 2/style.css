@@ -1,0 +1,37 @@
+h1{
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    }
+    
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: black;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px}
+    h2 {
+        color: #333;
+    }
+    p{
+        font-style: normal;
+        margin-bottom: 20px;
+    }
+    .www{
+    
+    color: brown;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-size: large;
+    
+    
+    }
+    
+    .custom-list {
+        border: 2px solid black;
+        padding: 20px;
+        width: fit-content;
+    }
+   

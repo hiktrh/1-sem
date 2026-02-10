@@ -1,0 +1,187 @@
+@import 'vars.scss';
+@import 'func.scss';
+
+@function font-size-scale($heading-size, $scale-factor) {
+    @return $heading-size / $scale-factor;
+  }
+  
+  @mixin styled-heading($heading-size, $scale-factor) {
+    font-size: $heading-size;
+    + div p {
+      font-size: font-size-scale($heading-size, $scale-factor);
+    }
+  }
+
+body {
+    margin: 10px;
+    padding: 0;
+    background-color: rgb(175, 93, 252);
+}
+
+@mixin inputZachet {
+    border: 1px solid ;
+    border-radius: 5px;
+}
+
+%inputZachetHover
+{
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: $header_color;
+    img {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        left: 10px;
+        top: 10px;;
+        height: 100px;
+    }
+    #menu{
+        float: right;
+        margin-right: 5%;
+        margin-top: 10px;
+        ul {
+            display: inline-block;
+            .m_items {
+    
+                border-radius: 5px;
+                list-style: none;
+                width: 100px;
+                margin: 0 20px;
+                text-align: center;
+                padding: 15px;
+                display: inline-block;
+                .m_link {
+                    text-decoration: none;
+                    color: $black;
+                }
+            }
+        }
+    }
+}
+
+
+aside {
+    float: right;
+    width: 20%;
+    height: 100%;
+    margin-right: 20px;
+    #other_menu {
+        h4 {
+            text-align: center;
+        }
+        #other_menu_items {
+            article{
+                width: 100%;
+                margin-bottom: 35px;
+                img {
+                    width: 100px;
+                    float: left;
+                }
+                p {
+                    height: 70px;
+                    margin: 0;
+                    margin-left: 120px;
+                }
+            }
+        }
+    }
+
+    form {
+        width: 100%;
+        height: auto;
+        h4 {
+            text-align: center;
+        }
+        p{
+            height: 55px;
+            label {
+                margin-left: 10px;
+                
+                input {
+                    @include inputZachet;
+                    float: right;
+                    margin-right: 20px;
+                    &:hover {
+                        @extend %inputZachetHover;
+                    }
+                }
+                #review {
+                    height: 50px;
+                }
+            }
+        }
+        button {
+            display: block;
+            @include inputZachet;
+           
+            margin: 10px auto;
+            padding: 10px;
+        }
+    }
+}
+
+section {
+    width: 79%;
+}
+
+footer {
+    height: 100px;
+    background-color: $footer_color;
+    
+    
+   
+    p {
+        padding: 40px;
+        text-align: center;
+    }
+}
+
+#first_section {
+    h1 {
+        text-align: center;
+    }
+    #first_p_div {
+        text-align: center;
+        .first_p_section {
+            display: inline-block;
+            width: 20%;
+            height: 200px;
+            padding: 15px;
+            margin-top: 0;
+           background-color: $text_color;
+            border-radius: 5px;
+        }
+        #midp {
+            margin: 25px 100px;
+            margin-top: 0;
+        }
+    }
+}
+
+ 
+#second_section {
+    h1 {
+        text-align: center;
+        margin-top: 0;
+    }
+    #second_section_img {
+        text-align: center;
+        margin-bottom: 58px;
+    }
+    img{
+        width: 20%;
+        height: 168px;
+        margin: 0 25px;
+        border-radius: 5px;
+    }
+}
+
+h1{
+    @include styled-heading($base-heading-size, $scale-factor);
+}

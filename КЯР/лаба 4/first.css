@@ -1,0 +1,76 @@
+.R{
+    display: inline;
+    padding: 10px;
+    border-width: 6px;
+    border-style: outset;
+    border-color: rgb(215, 0,0);
+}
+.G{
+    display: inline;
+    padding: 10px;
+    border-width: 6px;
+    border-style: dashed;
+    border-color: rgb(47, 232,47);
+}
+.B{
+display: inline;
+padding: 10px;
+border-width: 6px;
+border-style: dotted;
+border-color: rgb(42,42,255);
+}
+.C{
+    display: inline;
+    padding: 10px;
+    border-width: 6px;
+    border-style: double;
+    border-color: rgb(0,191,255);
+}
+.M{
+    display: inline;
+    padding: 6px;
+    border-width: 6px;
+    border-style: groove;
+    border-color: rgb(255,0,255);
+}
+.Y{
+    display: inline;
+    padding: 10px;
+    border-width: 6px;
+    border-style: inset;
+    border-color: rgb(221,221,3);
+}
+.K{
+    display: inline;
+    padding: 10px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: rgb(0,0,0);
+}
+.hik{
+    text-align: center;
+    margin-top: 20px;
+}
+span{
+    background-color: #FFA500;
+        display: inline-block; 
+        margin: 5px; 
+        padding: 5px; 
+        border: solid ; 
+        border-color: #ff4500; 
+}
+.one{
+    width: 400px;
+    border:solid 2px #ff7f50;
+    margin-left: auto;
+    margin-right: auto;
+}
+.two{
+   border: solid 5px rgb(255,0,0);
+   border-radius: 20px 40px 20px 40px;
+   box-shadow: rgba(0, 0, 0, 0.5) inset 2px 2px 8px 8px;
+   overflow: auto;
+}
+.three{
+   border: solid 2px #ff6347;
+}

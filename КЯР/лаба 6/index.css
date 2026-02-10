@@ -1,0 +1,78 @@
+h1{ 
+ 
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-weight: bold; 
+    text-align: center; 
+    } 
+     
+    body { 
+        font-family: Arial, sans-serif; 
+        line-height: 1.6; 
+        color: black; 
+        margin: 0 auto; 
+        padding: 20px;
+        background-image: url(photo_2024-11-14_15-09-15.jpg);
+        background-repeat: no-repeat;
+        background-size: 100px 100px;
+        background-position: top right;
+        background-attachment: fixed;
+    } 
+    h2 { 
+        color: #333; 
+    } 
+    p { 
+        font-style: normal; 
+        margin-bottom: 20px; 
+    } 
+    .www{ 
+     
+    color: brown; 
+    font-family: 'Times New Roman', Times, serif; 
+    font-weight: bolder; 
+    font-size: large; 
+     
+     
+    } 
+     
+    .custom-list { 
+        border: 2px solid black; 
+        padding: 20px; 
+        width: fit-content; 
+    } 
+   
+    ul li{
+        background-image: url(kisspng-computer-icons-download-approval-5b359c40866a20.5038650015302400645506.png);
+        background-repeat: no-repeat;
+        background-size: 10px 10px;
+        background-position: left;
+        padding: 0 0 0 15px;
+    }
+    ul{
+        list-style-type: none;
+    }
+    tr, td, th{
+         border: 2px solid black;
+       
+    }
+   table{
+    border-collapse: collapse;
+   }
+   .img1{
+    width:400px ;
+    height: 400px;
+    float: left;
+    margin-top: 10px;
+   }
+   .txt1{
+    height: 200px;
+    text-indent: 20px;
+   }
+   .img2{
+    width: 400px;
+    height: 400px;
+    float: right;
+   }
+   .txt2{
+    height: 200px;
+    text-indent: 20px;
+   }
